@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ed57c22d-1ca7-47ea-8972-d8ef8eb91122",
+    "title": "BR Diante de Ti - Quatro por Um teste",
+    "description": "teste",
+    "status": "in_progress",
+    "priority": "low",
+    "assigneeId": 4,
+    "createdAt": "2026-06-05T18:18:34.586Z",
+    "updatedAt": "2026-06-05T18:18:34.586Z"
+  },
+  {
+    "id": "1",
+    "title": "Configurar pipeline de CI",
+    "description": "Adicionar ESLint, Prettier, Husky e lint-staged ao projeto.",
+    "status": "done",
+    "priority": "high",
+    "assigneeId": 1,
+    "createdAt": "2026-05-01T10:00:00.000Z",
+    "updatedAt": "2026-05-02T14:30:00.000Z"
+  },
+  {
+    "id": "2",
+    "title": "Implementar listagem de usuários",
+    "description": "Consumir API REST do JSONPlaceholder com React Query.",
+    "status": "in_progress",
+    "priority": "medium",
+    "assigneeId": 2,
+    "createdAt": "2026-05-03T09:00:00.000Z",
+    "updatedAt": "2026-05-04T11:15:00.000Z"
+  },
+  {
+    "id": "3",
+    "title": "Escrever testes E2E",
+    "description": "Cobrir fluxo de login e navegação com Cypress.",
+    "status": "pending",
+    "priority": "low",
+    "assigneeId": null,
+    "createdAt": "2026-05-05T08:00:00.000Z",
+    "updatedAt": "2026-05-05T08:00:00.000Z"
+  }
+]
