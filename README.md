@@ -121,5 +121,4 @@ npm run cy:run
 
 Projeto criado para demonstração de competências técnicas em vagas de desenvolvedor frontend pleno.
 
-# skillflow
-# skillflow
+
